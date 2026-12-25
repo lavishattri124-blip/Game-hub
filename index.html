@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameZone - Play Free Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">🎮 GameZone</div>
+  <button id="homeBtn" onclick="showHome()">Home</button>
+</header>
+
+<section class="hero">
+  <h1>PLAY. EXPLORE. ENJOY.</h1>
+  <p>Discover your next favourite game!</p>
+  <input id="search" type="search"
+    placeholder="🔍 Search 100+ games..."
+    oninput="renderGames()">
+</section>
+
+<nav id="categories" class="categories">
+  <button class="active" onclick="setCategory('All',this)">All Games</button>
+  <button onclick="setCategory('Action',this)">Action</button>
+  <button onclick="setCategory('Racing',this)">Racing</button>
+  <button onclick="setCategory('Sports',this)">Sports</button>
+  <button onclick="setCategory('Puzzle',this)">Puzzle</button>
+  <button onclick="setCategory('Adventure',this)">Adventure</button>
+  <button onclick="setCategory('Arcade',this)">Arcade</button>
+</nav>
+
+<main>
+  <div id="homeView">
+    <div class="heading">
+      <h2>🔥 Popular Games</h2>
+      <span id="gameCount">100+ Games</span>
+    </div>
+
+    <div id="gamesGrid" class="games-grid"></div>
+  </div>
+
+  <section id="playerView" hidden>
+    <button class="back" onclick="showHome()">← Back to Games</button>
+    <h2 id="gameTitle">Game</h2>
+    <div id="gameArea" class="game-area"></div>
+    <p id="gameDescription"></p>
+  </section>
+</main>
+
+<footer>
+  <h2>🎮 GameZone</h2>
+  <p>Discover and enjoy browser games.</p>
+  <p>© 2026 GameZone. All rights reserved.</p>
+</footer>
+
+<script src="game.js"></script>
+</body>
+</html>
